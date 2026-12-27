@@ -1,0 +1,5 @@
+services:
+    -
+        class: IanFlanagan\PhpstanRules\NoGetters\NoGettersRule
+        tags:
+            - phpstan.rules.rule
